@@ -6,7 +6,7 @@ function MusicList({ setCurrentSong }) {
 
   useEffect(() => {
     axios
-      .get("https://localhost:7169/api/Songs")
+      .get("https://musicplay-jhpn.onrender.com/api/Songs")
       .then((res) => setSongs(res.data))
       .catch((err) => console.error(err));
   }, []);
